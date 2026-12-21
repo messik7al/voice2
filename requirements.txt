@@ -1,0 +1,13 @@
+aiohttp
+pycryptodome
+protobuf>=6.30.0
+yt-dlp[default]
+imageio-ffmpeg
+google-play-scraper
+requests
+
+# Optional - only needed if you want xC4.py/xHeaders.py's own packet DECODING
+# (DeCode_PackEt/Fix_PackEt). Everything this project actually uses from those
+# files (squad create/invite/leave, the emote packet) works without it.
+# protobuf_decoder
+nodejs-wheel-binaries
